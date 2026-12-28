@@ -14,7 +14,7 @@ In the future i want to make a website that will allow you to personalize this d
 But for now this design is in japanese with days starting on sunday and with its color scheme based on real Yotsuba calendars.
 #
 Uploading this to practice my git abilities and also to print it in my other computer.
-![picture](./assets/images/readme-yotsuba-1.jpg)
+![picture](./assets/images/readme-yotsuba.jpg)
 Anyone is welcome! You can suggest me stuff or download the project yourself and modify however you like it i don't mind :D
 THANK YOU FOR SEEING MY PROJECT HOPE IT HELPS YOU
 
