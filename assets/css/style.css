@@ -1,0 +1,125 @@
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+body {
+  background: #fdfbf2;
+  color: #1f2d1f;
+  font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-weight: 800;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header {
+  height: 535px;
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.text-header {
+  height: 100%;
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  color: #4f7d41;
+}
+.year {
+  font-size: 150px;
+  font-weight: 2000;
+  line-height: 0.85;
+}
+.main-title {
+  font-size: 30px;
+}
+.second-title {
+  font-weight: 650;
+}
+/* .subtitle {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    writing-mode: vertical-rl;
+    font-size: 18px;
+    letter-spacing: 0.3em;
+    justify-content: space-around;
+  }
+.sub-subtitle {
+    font-size: 20px;
+    max-height: 100%;
+    width: auto;
+} */
+.subtitle {
+  height: auto;
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  writing-mode: vertical-rl;
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  justify-content: flex-start;
+  gap: 18px;
+  margin-left: 34px;
+  margin-top: 8px;
+}
+.sub-subtitle {
+  font-size: 24px;
+  line-height: 1;
+  max-height: 100%;
+  width: auto;
+}
+.anotations {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  color: #4f7d41;
+  font-size: 17px;
+  
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px 20px;
+  width: 100%;
+  max-width: 750px;
+}
+.month-title {
+  text-align: center;
+  color: #4f7d41;
+  font-weight: 1200;
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 15px;
+}
+th {
+  border-bottom: 1px solid #333;
+  padding-bottom: 4px;
+  font-weight: 700;
+  font-size: 17px;
+
+}
+td {
+  padding: 3px 2px;
+  font-weight: 500;
+}
+
+td:nth-child(6),
+td:nth-child(7) {
+  color: #d97736;
+}
